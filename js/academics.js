@@ -31,9 +31,9 @@ const academicYears = [
         modules: [
 
             { code: "CMPG321", name: "Advanced Databases", mark: 87 },
-            { code: "CMPG322", name: "Decision Support Systems 2", mark: 84.5 },
+            { code: "CMPG322", name: "Decision Support Systems 2", mark: 85 },
             { code: "CMPG323", name: "IT Developments ", mark: 80 },
-            { code: "CMPG324", name: "Operating Systems", mark: 67.5 },
+            { code: "CMPG324", name: "Operating Systems", mark: 68 },
 
         ]
     },
