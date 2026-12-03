@@ -51,7 +51,7 @@ const semesters = {
         {
             module: "Decision Support Systems 2",
             code: "CMPG322",
-            mark: 84.5,
+            mark: 85,
             distinction: true
         },
 
@@ -65,7 +65,7 @@ const semesters = {
         {
             module: "Operating Systems",
             code: "CMPG324",
-            mark: 67.5,
+            mark: 68,
             distinction: false
         }
 
